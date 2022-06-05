@@ -25,7 +25,7 @@ Clone the specific version of rgbds we need (0.2.0 and 0.2.1 had segfaults on li
 `make`    
 `cd ..`
 
-Finally, build the ROM. We'll temporarily prepend the rgbds 0.2.2 we built to the path instead of installing it (so it doesn't overwrite newer versions). You will need to do this every time you open a new WSL terminal.
+Finally, build the ROM. We'll temporarily prepend the rgbds 0.2.2 we built to the path instead of installing it (so it doesn't overwrite newer versions). You will need to do this every time you start a new session.
 
 `export PATH=./rgbds:$PATH`    
 `make`    
