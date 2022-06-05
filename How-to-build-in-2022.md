@@ -19,7 +19,7 @@ Have to change the makefile to use python 2 instead of python 3
 change `PYTHON := python` to `PYTHON := python2`    
 save and quit
 
-Clone the specific version of rgbds we need (0.2.0 and 0.2.1 had segfaults on linking, but 0.2.2 seems to work just fine)    
+Clone the specific version of rgbds we need (0.2.2)    
 `git clone -b v0.2.2 https://github.com/gbdev/rgbds.git`    
 `cd rgbds`    
 `make`    
