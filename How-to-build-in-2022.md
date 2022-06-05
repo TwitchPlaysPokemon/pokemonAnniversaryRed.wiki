@@ -30,9 +30,7 @@ Finally, build the ROM. We'll temporarily prepend the rgbds 0.2.2 we built to th
 `export PATH=./rgbds:$PATH`    
 `make`    
 
-It built working ROMs of Anniversary Red and Anniversary Blue. Both of them load in my emulator and I was able to view the title screen and start the game.
-
-This repo is _very_ out of date though. I would encourage you to use the up-to-date [pokered](https://github.com/pret/pokered) repo they were initially branched from.
+This will build ROMs of Anniversary Red and Anniversary Blue.
 
 If you want to skip having to update PATH every time, you could install rgbds 0.2.2 as the main rgbds.    
 `cd rgbds`    
