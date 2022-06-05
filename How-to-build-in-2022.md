@@ -31,7 +31,3 @@ Finally, build the ROM. We'll temporarily prepend the rgbds 0.2.2 we built to th
 `make`    
 
 This will build ROMs of Anniversary Red and Anniversary Blue.
-
-If you want to skip having to update PATH every time, you could install rgbds 0.2.2 as the main rgbds.    
-`cd rgbds`    
-`sudo make install`
